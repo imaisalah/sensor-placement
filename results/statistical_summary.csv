@@ -1,0 +1,6 @@
+,coverage,coverage,coverage,coverage,weight,weight,weight,weight,redundancy,redundancy,fitness,fitness,fitness,runtime,runtime
+,mean,std,min,max,mean,std,min,max,mean,std,mean,std,max,mean,std
+algorithm,,,,,,,,,,,,,,,
+DE,1919.33,42.1,1879,1963,696447.99,29118.37,677120.63,729938.54,0.05,0.02,8881.49,254.09,9174.87,8.03,0.1
+GA,1998.67,137.39,1843,2103,856156.44,14652.6,840550.46,869619.71,0.08,0.02,10556.17,272.65,10742.51,4.47,0.14
+Hybrid,1981.33,194.28,1804,2189,833634.38,69756.6,753086.4,873915.08,0.12,0.06,10311.65,520.19,10682.58,8.45,0.06
